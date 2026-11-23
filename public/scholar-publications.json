@@ -701,7 +701,7 @@
     "journal": "Blackwell Publishing Ltd",
     "abstract": "Species distribution models (SDMs) are widely used in ecology. In theory, SDMs capture (at least part of) species' ecological niches and can be used to make inferences about the distribution of suitable habitat for species of interest. Because habitat suitability is expected to influence population demography, SDMs have been used to estimate a variety of population parameters, from occurrence to genetic diversity. However, a critical look at the ability of SDMs to predict independent data across different aspects of population biology is lacking. Here, we systematically reviewed the literature, retrieving 201 studies that tested predictions from SDMs against independent assessments of occurrence, abundance, population performance, and genetic diversity. Although there is some support for the ability of SDMs to predict occurrence (~53% of studies depending on how support was assessed), the predictive performance …",
     "url": "https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/ecog.05877",
-    "citations": 375,
+    "citations": 376,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -990,7 +990,7 @@
     "journal": "Nature Ecology & Evolution",
     "abstract": "Protecting nature’s contributions to people requires accelerating extinction risk assessment and better integrating evolutionary, functional and used diversity with conservation planning. Here, we report machine learning extinction risk predictions for 1,381 palm species (Arecaceae), a plant family of high socio-economic and ecological importance. We integrate these predictions with published assessments for 508 species (covering 75% of all palm species) and we identify top-priority regions for palm conservation on the basis of their proportion of threatened evolutionarily distinct, functionally distinct and used species. Finally, we explore palm use resilience to identify non-threatened species that could potentially serve as substitutes for threatened used species by providing similar products. We estimate that over a thousand palms (56%) are probably threatened, including 185 species with documented uses. Some …",
     "url": "https://www.nature.com/articles/s41559-022-01858-0",
-    "citations": 32,
+    "citations": 33,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1065,7 +1065,7 @@
     "journal": "Diversity and Distributions",
     "abstract": "Mountains shelter high biological diversity and constitute both important barriers and confluence areas for species. They often contain species whose populations occur at their range limit (peripheral species), which according to the “Centre‐Periphery” hypothesis (CPH) are expected to occur in marginal environments, exhibit low abundance and consequently high vulnerability. Our study investigates this hypothesis for the flora of the Pyrenees, a biogeographical crossroads containing a large proportion of the total European plant diversity.Pyrenees.We determined whether more than 2600 native plant species were endemic to the Pyrenees or found at the centre or periphery of their whole distribution range within the mountain chain. We then compared the ecological preferences, local and regional abundance, and conservation status among central, peripheral and endemic species …",
     "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ddi.13487",
-    "citations": 12,
+    "citations": 13,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1176,7 +1176,7 @@
     "journal": "Nature ecology & evolution",
     "abstract": "To meet the ambitious objectives of biodiversity and climate conventions, the international community requires clarity on how these objectives can be operationalized spatially and how multiple targets can be pursued concurrently. To support goal setting and the implementation of international strategies and action plans, spatial guidance is needed to identify which land areas have the potential to generate the greatest synergies between conserving biodiversity and nature’s contributions to people. Here we present results from a joint optimization that minimizes the number of threatened species, maximizes carbon retention and water quality regulation, and ranks terrestrial conservation priorities globally. We found that selecting the top-ranked 30% and 50% of terrestrial land area would conserve respectively 60.7% and 85.3% of the estimated total carbon stock and 66% and 89.8% of all clean water, in addition to …",
     "url": "https://www.nature.com/articles/s41559-021-01528-7",
-    "citations": 518,
+    "citations": 520,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1199,7 +1199,7 @@
     "journal": "MDPI",
     "abstract": "There is a pressing need to conserve plant diversity to prevent extinctions and to enable sustainable use of plant material by current and future generations. Here, we review the contribution that living collections and seed banks based in botanic gardens around the world make to wild plant conservation and to tackling global challenges. We focus in particular on the work of Botanic Gardens Conservation International and the Millennium Seed Bank of the Royal Botanic Gardens, Kew, with its associated global Partnership. The advantages and limitations of conservation of plant diversity as both living material and seed collections are reviewed, and the need for additional research and conservation measures, such as cryopreservation, to enable the long-term conservation of ‘exceptional species’ is discussed. We highlight the importance of networks and sharing access to data and plant material. The skill sets found within botanic gardens and seed banks complement each other and enable the development of integrated conservation (linking in situ and ex situ efforts). Using a number of case studies we demonstrate how botanic gardens and seed banks support integrated conservation and research for agriculture and food security, restoration and reforestation, as well as supporting local livelihoods.",
     "url": "https://www.mdpi.com/2223-7747/10/11/2371",
-    "citations": 160,
+    "citations": 161,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1415,7 +1415,7 @@
     "journal": "Proceedings of the National Academy of Sciences",
     "abstract": "In 2012, an unusual outbreak of urban malaria was reported from Djibouti City in the Horn of Africa and increasingly severe outbreaks have been reported annually ever since. Subsequent investigations discovered the presence of an Asian mosquito species; Anopheles stephensi, a species known to thrive in urban environments. Since that first report, An. stephensi has been identified in Ethiopia and Sudan, and this worrying development has prompted the World Health Organization (WHO) to publish a vector alert calling for active mosquito surveillance in the region. Using an up-to-date database of published locational records for An. stephensi across its full range (Asia, Arabian Peninsula, Horn of Africa) and a set of spatial models that identify the environmental conditions that characterize a species’ preferred habitat, we provide evidence-based maps predicting the possible locations across Africa where An …",
     "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2003976117",
-    "citations": 487,
+    "citations": 488,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1577,7 +1577,7 @@
     "journal": "",
     "abstract": "Never before has the biosphere, the thin layer of life we call home, been under such intensive and urgent threat. Deforestation rates have soared as we have cleared land to feed ever-more people, global emissions are disrupting the climate system, new pathogens threaten our crops and our health, illegal trade has eradicated entire plant populations, and non-native species are outcompeting local floras. Biodiversity is being lost–locally, regionally and globally. Yet this biodiversity sustains our lives. Open your fridge, peek into your medicine cupboard, examine your living room, feel your clothes. For thousands of years, we have searched nature to satisfy our hunger, cure our diseases, build our houses, and make our lives more comfortable. But our early exploration of useful traits in species relied on rudimentary tools, and indigenous knowledge was lost as local traditions were downplayed and globalisation emerged. As a result, humanity is still a long way from utilising the full potential of biodiversity, in particular plants and fungi, which play critical roles in ecosystems. Now, more than ever before, we need to explore the solutions they could provide to the global challenges we face.New species are still being scientifically named and described each year, but, at the same time, others are moving towards extinction–losing the battle against the threats they face. A detailed understanding of these two sides of the coin is critical to conserving plants and fungi, along with the useful characteristics they hold. The responsible exploration of natural products, through advances in biotechnology and other techniques, will help us identify and utilise the useful …",
     "url": "https://hal.science/hal-02957519/",
-    "citations": 442,
+    "citations": 444,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -2187,7 +2187,7 @@
     "journal": "Ecography",
     "abstract": "Hutchinson defined the ecological niche as a hypervolume shaped by the environmental conditions under which a species can ‘exist indefinitely’. Although several authors further discussed the need to adopt a demographic perspective of the ecological niche theory, very few have investigated the environmental requirements of different components of species’ life cycles (i.e. vital rates) in order to examine their internal niche structures. It therefore remains unclear how species’ demography, niches and distributions are interrelated. Using comprehensive demographic data for two well‐studied, short‐lived plants (Plantago coronopus, Clarkia xantiana), we show that the arrangement of species’ demographic niches reveals key features of their environmental niches and geographic distributions. In Plantago coronopus, opposing geographic trends in some individual vital rates, through different responses to …",
     "url": "https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/ecog.03414",
-    "citations": 98,
+    "citations": 99,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -2275,7 +2275,7 @@
     "journal": "Blackwell Publishing Ltd",
     "abstract": "The ‘centre–periphery hypothesis’ (CPH) is a long‐standing postulate in ecology that states that genetic variation and demographic performance of a species decrease from the centre to the edge of its geographic range. This hypothesis is based on an assumed concordance between geographical peripherality and ecological marginality such that environmental conditions become harsher towards the limits of a species range. In this way, the CPH sets the stage for understanding the causes of distribution limits. To date, no study has examined conjointly the consistency of these postulates. In an extensive literature review we discuss the birth and development of the CPH and provide an assessment of the CPH by reviewing 248 empirical studies in the context of three main themes. First, a decrease in species occurrence towards their range limits was observed in 81% of studies, while only 51% demonstrated …",
     "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/brv.12313",
-    "citations": 530,
+    "citations": 531,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -2305,7 +2305,7 @@
     "journal": "Global Ecology and Biogeography",
     "abstract": "The ‘centre–periphery hypothesis’ (CPH) predicts that species performance (genetics, physiology, morphology, demography) will decline gradually from the centre towards the periphery of the geographic range. This hypothesis has been subjected to continuous debate since the 1980s, essentially because empirical studies have shown contrasting patterns. Moreover, it has been proposed that species performance might not be higher at the geographic range centre but rather at the environmental optimum or at sites presenting greater environmental stability in time. In this paper we re‐evaluate the CPH by disentangling the effects of geographic, climatic and historical centrality/marginality on the demography of three widely distributed plant species and the genetic diversity of one of them.Europe and North America.Based on a species distribution modelling approach, we test whether …",
     "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/geb.12263",
-    "citations": 163,
+    "citations": 164,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -2323,7 +2323,7 @@
     "journal": "GCB Bioenergy",
     "abstract": "Both climate change and habitat modification exert serious pressure on biodiversity. Although climate change mitigation has been identified as an important strategy for biodiversity conservation, bioenergy remains a controversial mitigation action due to its potential negative ecological and socio‐economic impacts which arise through habitat modification by land use change. While the debate continues, the separate or simultaneous impacts of both climate change and bioenergy on biodiversity have not yet been compared. We assess projected range shifts of 156 European bird species by 2050 under two alternative climate change trajectories: a baseline scenario, where the global mean temperature increases by 4 °C by the end of the century, and a 2 degrees scenario, where global concerted effort limits the temperature increase to below 2 °C. For the latter scenario, we also quantify the pressure exerted by …",
     "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/gcbb.12178",
-    "citations": 27,
+    "citations": 26,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
