@@ -72,7 +72,7 @@
     "journal": "Environmental Research Letters",
     "abstract": "During the last decade, the Horn of Africa has experienced an unexpected surge in urban malaria cases, with annual outbreaks intensifying each year in some countries. The trend began in 2012 in Djibouti City, followed by outbreaks in 2016 in Ethiopia and Sudan. Research involving mosquito surveillance revealed the presence of Anopheles stephensi, a species originating in Asia and well-adapted to urban environments. The World Health Organisation subsequently issued a vector alert, urging increased mosquito surveillance in the affected areas. Here, we analysed a database of geo-referenced records of An. stephensi collected across its native range to explore whether the recent range expansion of this vector in the Horn of Africa could be attributed to climate change. To this end, we implemented a boosted regression tree approach to train ecological niche models and investigated changes in the …",
     "url": "https://iopscience.iop.org/article/10.1088/1748-9326/ae51a7/meta",
-    "citations": 3,
+    "citations": 4,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -359,6 +359,29 @@
     "_scholar_id": "pRpsOngAAAAJ"
   },
   {
+    "title": "Plant diversity darkspots for global collection priorities",
+    "authors": [
+      "Ian Ondo",
+      "Kiran L Dhanjal‐Adams",
+      "Samuel Pironon",
+      "Daniele Silvestro",
+      "Matheus Colli‐Silva",
+      "Victor Deklerck",
+      "Olwen M Grace",
+      "Alexandre K Monro",
+      "Nicky Nicolson",
+      "Barnaby Walker",
+      "Alexandre Antonelli"
+    ],
+    "year": 2024,
+    "journal": "New Phytologist",
+    "abstract": "  More than 15% of all vascular plant species may remain scientifically undescribed, and many of the > 350 000 described species have no or few geographic records documenting their distribution. Identifying and understanding taxonomic and geographic knowledge shortfalls is key to prioritising future collection and conservation efforts. Using extensive data for 343 523 vascular plant species and time‐to‐event analyses, we conducted multiple tests related to plant taxonomic and geographic data shortfalls, and identified 33 global diversity darkspots (those ‘botanical countries’ predicted to contain most undescribed and not yet recorded species). We defined priority regions for future collection according to several socio‐economic and environmental scenarios. Most plant diversity darkspots are found within global biodiversity hotspots, with the exception of New Guinea. We identify Colombia, Myanmar, New …",
+    "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.20024",
+    "citations": 178,
+    "_fetched_for": "Samuel Pironon",
+    "_scholar_id": "pRpsOngAAAAJ"
+  },
+  {
     "title": "The global distribution of plants used by humans",
     "authors": [
       "Samuel Pironon",
@@ -387,30 +410,7 @@
     "journal": "Science",
     "abstract": "Plants sustain human life. Understanding geographic patterns of the diversity of species used by people is thus essential for the sustainable management of plant resources. Here, we investigate the global distribution of 35,687 utilized plant species spanning 10 use categories (e.g., food, medicine, material). Our findings indicate general concordance between utilized and total plant diversity, supporting the potential for simultaneously conserving species diversity and its contributions to people. Although Indigenous lands across Mesoamerica, the Horn of Africa, and Southern Asia harbor a disproportionate diversity of utilized plants, the incidence of protected areas is negatively correlated with utilized species richness. Finding mechanisms to preserve areas containing concentrations of utilized plants and traditional knowledge must become a priority for the implementation of the Kunming-Montreal Global Biodiversity …",
     "url": "https://www.science.org/doi/abs/10.1126/science.adg8028",
-    "citations": 175,
-    "_fetched_for": "Samuel Pironon",
-    "_scholar_id": "pRpsOngAAAAJ"
-  },
-  {
-    "title": "Plant diversity darkspots for global collection priorities",
-    "authors": [
-      "Ian Ondo",
-      "Kiran L Dhanjal‐Adams",
-      "Samuel Pironon",
-      "Daniele Silvestro",
-      "Matheus Colli‐Silva",
-      "Victor Deklerck",
-      "Olwen M Grace",
-      "Alexandre K Monro",
-      "Nicky Nicolson",
-      "Barnaby Walker",
-      "Alexandre Antonelli"
-    ],
-    "year": 2024,
-    "journal": "New Phytologist",
-    "abstract": "  More than 15% of all vascular plant species may remain scientifically undescribed, and many of the > 350 000 described species have no or few geographic records documenting their distribution. Identifying and understanding taxonomic and geographic knowledge shortfalls is key to prioritising future collection and conservation efforts. Using extensive data for 343 523 vascular plant species and time‐to‐event analyses, we conducted multiple tests related to plant taxonomic and geographic data shortfalls, and identified 33 global diversity darkspots (those ‘botanical countries’ predicted to contain most undescribed and not yet recorded species). We defined priority regions for future collection according to several socio‐economic and environmental scenarios. Most plant diversity darkspots are found within global biodiversity hotspots, with the exception of New Guinea. We identify Colombia, Myanmar, New …",
-    "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.20024",
-    "citations": 174,
+    "citations": 177,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -495,7 +495,7 @@
     "journal": "Nature Publishing Group UK",
     "abstract": "The global biodiversity crisis in agriculture is overlooked compared with that in wild systems. This must change if we are to safeguard domesticated plant diversity and meet global sustainable development and biodiversity goals. In this Perspective, we review tools developed through decades of wild biodiversity conservation and provide a framework for adapting and applying these for agrobiodiversity conservation. We focus on challenges and solutions around monitoring the status of agrobiodiversity, prioritizing its conservation, conserving it in situ and financing to ensure these actions can be maintained long term. Conserving global agrobiodiversity supports wider conservation efforts and is crucial for achieving food security, climate resilience and a sustainable future.",
     "url": "https://www.nature.com/articles/s41893-024-01427-2",
-    "citations": 54,
+    "citations": 56,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -519,7 +519,7 @@
     "journal": "New Phytologist",
     "abstract": "  Angiosperms with large genomes experience nuclear‐, cellular‐, and organism‐level constraints that may limit their phenotypic plasticity and ecological niche, which could increase their risk of extinction. Therefore, we test the hypotheses that large‐genomed species are more likely to be threatened with extinction than those with small genomes, and that the effect of genome size varies across three selected covariates: life form, endemism, and climatic zone. We collated genome size and extinction risk information for a representative sample of angiosperms comprising 3250 species, which we analyzed alongside life form, endemism, and climatic zone variables using a phylogenetic framework. Genome size is positively correlated with extinction risk, a pattern driven by a signal in herbaceous but not woody species, regardless of climate and endemism. The influence of genome size is stronger in endemic …",
     "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.19947",
-    "citations": 33,
+    "citations": 34,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -662,7 +662,7 @@
     "journal": "Plants, People, Planet",
     "abstract": "The global success and expansion of a small pool of major crops, including rice, wheat and maize, risks homogenising global agriculture. Focusing on the agriculturally diverse Ethiopian Highlands, this study tested whether farm diversity tends to be lower among farmers who grow more introduced crops. Surprisingly, it was found that farmers have successfully integrated introduced crops, resulting in more diverse and heterogenous farms without negatively impacting indigenous crop diversity. This is encouraging because diverse farms, comprising indigenous agricultural systems supplemented by introduced crops, may help address global challenges such as food insecurity.  The global expansion of a handful of major crops risks eroding indigenous crop diversity and homogenising agroecosystems, with significant consequences for sustainable and resilient food systems …",
     "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1002/ppp3.10407",
-    "citations": 14,
+    "citations": 15,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -701,7 +701,7 @@
     "journal": "Blackwell Publishing Ltd",
     "abstract": "Species distribution models (SDMs) are widely used in ecology. In theory, SDMs capture (at least part of) species' ecological niches and can be used to make inferences about the distribution of suitable habitat for species of interest. Because habitat suitability is expected to influence population demography, SDMs have been used to estimate a variety of population parameters, from occurrence to genetic diversity. However, a critical look at the ability of SDMs to predict independent data across different aspects of population biology is lacking. Here, we systematically reviewed the literature, retrieving 201 studies that tested predictions from SDMs against independent assessments of occurrence, abundance, population performance, and genetic diversity. Although there is some support for the ability of SDMs to predict occurrence (~53% of studies depending on how support was assessed), the predictive performance …",
     "url": "https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/ecog.05877",
-    "citations": 377,
+    "citations": 378,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -797,7 +797,7 @@
     "journal": "American Association for the Advancement of Science",
     "abstract": "Madagascar’s unique biota is heavily affected by human activity and is under intense threat. Here, we review the current state of knowledge on the conservation status of Madagascar’s terrestrial and freshwater biodiversity by presenting data and analyses on documented and predicted species-level conservation statuses, the most prevalent and relevant threats, ex situ collections and programs, and the coverage and comprehensiveness of protected areas. The existing terrestrial protected area network in Madagascar covers 10.4% of its land area and includes at least part of the range of the majority of described native species of vertebrates with known distributions (97.1% of freshwater fishes, amphibians, reptiles, birds, and mammals combined) and plants (67.7%). The overall figures are higher for threatened species (97.7% of threatened vertebrates and 79.6% of threatened plants occurring within at least one …",
     "url": "https://www.science.org/doi/abs/10.1126/science.adf1466",
-    "citations": 231,
+    "citations": 234,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -893,7 +893,7 @@
     "journal": "American Association for the Advancement of Science",
     "abstract": "Madagascar’s biota is hyperdiverse and includes exceptional levels of endemicity. We review the current state of knowledge on Madagascar’s past and current terrestrial and freshwater biodiversity by compiling and presenting comprehensive data on species diversity, endemism, and rates of species description and human uses, in addition to presenting an updated and simplified map of vegetation types. We report a substantial increase of records and species new to science in recent years; however, the diversity and evolution of many groups remain practically unknown (e.g., fungi and most invertebrates). Digitization efforts are increasing the resolution of species richness patterns and we highlight the crucial role of field- and collections-based research for advancing biodiversity knowledge and identifying gaps in our understanding, particularly as species richness corresponds closely to collection effort …",
     "url": "https://www.science.org/doi/abs/10.1126/science.abf0869",
-    "citations": 216,
+    "citations": 218,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1176,7 +1176,7 @@
     "journal": "Nature ecology & evolution",
     "abstract": "To meet the ambitious objectives of biodiversity and climate conventions, the international community requires clarity on how these objectives can be operationalized spatially and how multiple targets can be pursued concurrently. To support goal setting and the implementation of international strategies and action plans, spatial guidance is needed to identify which land areas have the potential to generate the greatest synergies between conserving biodiversity and nature’s contributions to people. Here we present results from a joint optimization that minimizes the number of threatened species, maximizes carbon retention and water quality regulation, and ranks terrestrial conservation priorities globally. We found that selecting the top-ranked 30% and 50% of terrestrial land area would conserve respectively 60.7% and 85.3% of the estimated total carbon stock and 66% and 89.8% of all clean water, in addition to …",
     "url": "https://www.nature.com/articles/s41559-021-01528-7",
-    "citations": 522,
+    "citations": 524,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1199,7 +1199,7 @@
     "journal": "MDPI",
     "abstract": "There is a pressing need to conserve plant diversity to prevent extinctions and to enable sustainable use of plant material by current and future generations. Here, we review the contribution that living collections and seed banks based in botanic gardens around the world make to wild plant conservation and to tackling global challenges. We focus in particular on the work of Botanic Gardens Conservation International and the Millennium Seed Bank of the Royal Botanic Gardens, Kew, with its associated global Partnership. The advantages and limitations of conservation of plant diversity as both living material and seed collections are reviewed, and the need for additional research and conservation measures, such as cryopreservation, to enable the long-term conservation of ‘exceptional species’ is discussed. We highlight the importance of networks and sharing access to data and plant material. The skill sets found within botanic gardens and seed banks complement each other and enable the development of integrated conservation (linking in situ and ex situ efforts). Using a number of case studies we demonstrate how botanic gardens and seed banks support integrated conservation and research for agriculture and food security, restoration and reforestation, as well as supporting local livelihoods.",
     "url": "https://www.mdpi.com/2223-7747/10/11/2371",
-    "citations": 160,
+    "citations": 163,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1415,7 +1415,7 @@
     "journal": "Proceedings of the National Academy of Sciences",
     "abstract": "In 2012, an unusual outbreak of urban malaria was reported from Djibouti City in the Horn of Africa and increasingly severe outbreaks have been reported annually ever since. Subsequent investigations discovered the presence of an Asian mosquito species; Anopheles stephensi, a species known to thrive in urban environments. Since that first report, An. stephensi has been identified in Ethiopia and Sudan, and this worrying development has prompted the World Health Organization (WHO) to publish a vector alert calling for active mosquito surveillance in the region. Using an up-to-date database of published locational records for An. stephensi across its full range (Asia, Arabian Peninsula, Horn of Africa) and a set of spatial models that identify the environmental conditions that characterize a species’ preferred habitat, we provide evidence-based maps predicting the possible locations across Africa where An …",
     "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2003976117",
-    "citations": 493,
+    "citations": 498,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1577,7 +1577,7 @@
     "journal": "",
     "abstract": "Never before has the biosphere, the thin layer of life we call home, been under such intensive and urgent threat. Deforestation rates have soared as we have cleared land to feed ever-more people, global emissions are disrupting the climate system, new pathogens threaten our crops and our health, illegal trade has eradicated entire plant populations, and non-native species are outcompeting local floras. Biodiversity is being lost–locally, regionally and globally. Yet this biodiversity sustains our lives. Open your fridge, peek into your medicine cupboard, examine your living room, feel your clothes. For thousands of years, we have searched nature to satisfy our hunger, cure our diseases, build our houses, and make our lives more comfortable. But our early exploration of useful traits in species relied on rudimentary tools, and indigenous knowledge was lost as local traditions were downplayed and globalisation emerged. As a result, humanity is still a long way from utilising the full potential of biodiversity, in particular plants and fungi, which play critical roles in ecosystems. Now, more than ever before, we need to explore the solutions they could provide to the global challenges we face.New species are still being scientifically named and described each year, but, at the same time, others are moving towards extinction–losing the battle against the threats they face. A detailed understanding of these two sides of the coin is critical to conserving plants and fungi, along with the useful characteristics they hold. The responsible exploration of natural products, through advances in biotechnology and other techniques, will help us identify and utilise the useful …",
     "url": "https://hal.science/hal-02957519/",
-    "citations": 446,
+    "citations": 448,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1614,7 +1614,7 @@
     "journal": "",
     "abstract": "Biodiversity is essential to food security and nutrition locally and globally. By reviewing the global state of edible plants and highlighting key neglected and underutilized species (NUS), we attempt to unlock plant food resources and explore the role of fungi, which along with the wealth of traditional knowledge about their uses and practices, could help support sustainable agriculture while ensuring better protection of the environment and the continued delivery of its ecosystem services. This work will inform a wide range of user communities, including scientists, conservation and development organizations, policymakers, and the public of the importance of biodiversity beyond mainstream crops.As the world's population is increasing, humanity is facing both shortages (hunger) and excesses (obesity) of calorie and nutrient intakes. Biodiversity is fundamental to addressing this …",
     "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1002/ppp3.10145",
-    "citations": 423,
+    "citations": 426,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -1687,7 +1687,7 @@
     "journal": "Environmental and Experimental Botany",
     "abstract": "More than 31,000 useful plant species have been documented to fulfil needs and services for humans or the animals and environment we depend on. Despite this diversity, humans currently satisfy most requirements with surprisingly few plant species; for example, just three crops – rice, wheat and maize – comprise more than 50% of plant derived calories. Here, we synthesize the projected impact of global climatic change on useful plants across the spectrum of plant domestication. We illustrate the demographic, spatial, ecophysiological, chemical, functional, evolutionary and cultural traits that are likely to characterise useful plants and their resilience in the next century. Using this framework, we consider a range of possible pathways for future human use of plants. These are centred on two trade-offs: i) diversification versus specialization in the range of species we utilize, and ii) substitution of the species towards …",
     "url": "https://www.sciencedirect.com/science/article/pii/S0098847219304459",
-    "citations": 83,
+    "citations": 84,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
@@ -2361,7 +2361,7 @@
     "journal": "Diversity and distributions",
     "abstract": "Conservation planning exercises increasingly rely on species distributions predicted either from one particular statistical model or, more recently, from an ensemble of models (i.e. ensemble forecasting). However, it has not yet been explored how different ways of summarizing ensemble predictions affect conservation planning outcomes. We evaluate these effects and compare commonplace consensus methods, applied before the conservation prioritization phase, to a novel method that applies consensus after reserve selection.Europe.We used an ensemble of predicted distributions of 146 Western Palaearctic bird species in alternative ways: four different consensus methods, as well as distributions discounted with variability, were used to produce inputs for spatial conservation prioritization. In addition, we developed and tested a novel method, in which we built 100 datasets by …",
     "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ddi.12162",
-    "citations": 165,
+    "citations": 166,
     "_fetched_for": "Samuel Pironon",
     "_scholar_id": "pRpsOngAAAAJ"
   },
