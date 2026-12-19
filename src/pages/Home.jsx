@@ -27,7 +27,7 @@ export default function Home() {
   const reducedMotion = useRef(false);
 
   useEffect(() => {
-    fetchJSONC("/home.jsonc")
+    fetchJSONC("/data/home.jsonc")
       .then(setData)
       .catch((err) => console.error("home.jsonc load error:", err));
   }, []);

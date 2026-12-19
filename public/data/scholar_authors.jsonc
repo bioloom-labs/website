@@ -1,6 +1,6 @@
 // Google Scholar authors — used by scripts/fetch_scholar.py to pull publications.
 // Run: python scripts/fetch_scholar.py
-// Output: public/scholar-publications.json  (read by the Publications page)
+// Output: public/data/scholar-publications.json  (read by the Publications page)
 //
 // Fields:
 //   scholar_id  — the "user=..." part of the Google Scholar profile URL (required)

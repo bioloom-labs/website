@@ -601,7 +601,7 @@ export default function People() {
   useEffect(() => {
     async function load() {
       try {
-        const response = await fetchJSONC("/people.jsonc");
+        const response = await fetchJSONC("/data/people.jsonc");
         const previous = Array.isArray(response?.previous) ? response.previous : [];
         let sections = [];
         if (Array.isArray(response?.current_sections)) {

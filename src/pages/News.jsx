@@ -1382,13 +1382,13 @@ export default function News() {
 
   useEffect(() => {
     let live = true;
-    fetchJSONC("/news.jsonc")
+    fetchJSONC("/data/news.jsonc")
       .then((data) => live && setRaw(Array.isArray(data) ? data : []))
       .catch((e) => live && setError(e?.message ?? "Failed to load news"))
       .finally(() => live && setLoading(false));
     // Bylines borrow their author's photo, role and page from the People data;
     // without it a post still shows the name it was given.
-    fetchJSONC("/people.jsonc")
+    fetchJSONC("/data/people.jsonc")
       .then((data) => {
         if (!live) return;
         const members = [
@@ -1467,7 +1467,7 @@ export default function News() {
         {/* Photo background — the Fabric of Life installation, close up (Figure 4b of the post) */}
         <div className="absolute inset-0">
           <img
-            src="/news/22-09-2026/fold-5-installation-detail.webp"
+            src="/images/news/2026-09-22/fold-5-installation-detail.webp"
             alt=""
             aria-hidden="true"
             className="h-full w-full object-cover object-center"

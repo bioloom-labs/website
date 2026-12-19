@@ -1,6 +1,6 @@
 // Client-side semantic search for the Publications page.
 //
-// Pairs precomputed publication embeddings (public/publications-embeddings.json,
+// Pairs precomputed publication embeddings (public/data/publications-embeddings.json,
 // produced by scripts/embed-publications.mjs) with a small sentence-embedding
 // model loaded lazily in the browser. The query is embedded in-browser and
 // ranked against the publications by cosine similarity. No server, no API key.
@@ -24,7 +24,7 @@ export function normalizeTitle(t) {
 
 export function loadEmbeddings() {
   if (!embeddingsPromise) {
-    embeddingsPromise = fetch("/publications-embeddings.json")
+    embeddingsPromise = fetch("/data/publications-embeddings.json")
       .then((r) => {
         if (!r.ok) throw new Error("embeddings not found");
         return r.json();

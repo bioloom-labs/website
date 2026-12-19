@@ -2,14 +2,14 @@
   "title": "The Origins of BIOLOOM",
   "eyebrow": "About Us",
   "videos": {
-    "intro": "/images/videos/about/1080p_weavingloom.mp4",
+    "intro": "/videos/about/1080p_weavingloom.mp4",
     "narrative": [
-      "/images/videos/about/1080p_holdingplant.mp4",
-      "/images/videos/about/deforestation.mp4",
+      "/videos/about/1080p_holdingplant.mp4",
+      "/videos/about/deforestation.mp4",
       null,
-      "/images/videos/about/under_tree.mp4"
+      "/videos/about/under_tree.mp4"
     ],
-    "sections": "/images/videos/about/1080p_beereddahlia.mp4"
+    "sections": "/videos/about/1080p_beereddahlia.mp4"
   },
   "videoAttributions": {
     "intro": {

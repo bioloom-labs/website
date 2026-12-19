@@ -28,11 +28,11 @@ import {
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(ROOT, "dist");
-const PUBLIC = join(ROOT, "public");
+const DATA = join(ROOT, "public", "data");
 
 const readJSONC = (name) =>
   JSON.parse(
-    readFileSync(join(PUBLIC, name), "utf8")
+    readFileSync(join(DATA, name), "utf8")
       .replace(/\/\*[\s\S]*?\*\//g, "")
       .replace(/(^|\s)\/\/.*$/gm, "$1")
   );
@@ -59,7 +59,7 @@ const about = readJSONC("about.jsonc");
 const research = readJSONC("research.jsonc");
 const people = readJSONC("people.jsonc");
 const news = readJSONC("news.jsonc");
-const publications = JSON.parse(readFileSync(join(PUBLIC, "scholar-publications.json"), "utf8"));
+const publications = JSON.parse(readFileSync(join(DATA, "scholar-publications.json"), "utf8"));
 
 const members = [
   ...people.current_sections.flatMap((s) => s.members.map((m) => ({ ...m, section: s.title }))),

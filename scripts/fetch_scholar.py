@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
-Fetch the lab's publications and write public/scholar-publications.json.
+Fetch the lab's publications and write public/data/scholar-publications.json.
 
 Google Scholar decides which papers are listed: each lab member's profile in
-public/scholar_authors.jsonc. The profile gives the title, year, venue and
+public/data/scholar_authors.jsonc. The profile gives the title, year, venue and
 citation count. Scholar's per-paper pages now sit behind a JavaScript check
 that scripts can't pass, so for new papers the authors, link and abstract come
 from OpenAlex (matched by title), with the abstract taken from Crossref where
 the publisher deposited one. A paper OpenAlex doesn't have is still listed,
 crediting the lab member, and is looked up again on later runs.
-Hand edits (hide / fix / add) come from public/edit-publications.jsonc.
+Hand edits (hide / fix / add) come from scripts/edit-publications.jsonc.
 
 Install dependency:
     pip install scholarly "bibtexparser<2"
@@ -37,9 +37,9 @@ except ImportError:
     sys.exit("scholarly not installed. Run: pip install scholarly")
 
 ROOT = Path(__file__).parent.parent
-AUTHORS_FILE = ROOT / "public" / "scholar_authors.jsonc"
-EDITS_FILE = ROOT / "public" / "edit-publications.jsonc"
-OUTPUT_FILE = ROOT / "public" / "scholar-publications.json"
+AUTHORS_FILE = ROOT / "public" / "data" / "scholar_authors.jsonc"
+EDITS_FILE = ROOT / "scripts" / "edit-publications.jsonc"
+OUTPUT_FILE = ROOT / "public" / "data" / "scholar-publications.json"
 
 USER_AGENT = "publications-fetch/1.0"
 PROFILE_ONLY = "scholar-profile"  # _details value for papers OpenAlex didn't have

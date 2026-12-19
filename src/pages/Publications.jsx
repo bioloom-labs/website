@@ -435,13 +435,13 @@ export default function Publications() {
       setError(null);
       try {
         // Lab member names from scholar_authors.jsonc (for highlighting)
-        const authorConfig = await fetchJSONC("/scholar_authors.jsonc");
+        const authorConfig = await fetchJSONC("/data/scholar_authors.jsonc");
         const labNames = (authorConfig || []).map((a) => a.name).filter(Boolean);
         setLabAuthorNames(labNames);
         const labNameSet = new Set(labNames.map((n) => n.toLowerCase()));
 
         // Static pre-fetched publications
-        const res = await fetch("/scholar-publications.json");
+        const res = await fetch("/data/scholar-publications.json");
         const contentType = res.headers.get("content-type") || "";
         if (!res.ok || !contentType.includes("json")) {
           setError(

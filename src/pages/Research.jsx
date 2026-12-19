@@ -591,7 +591,7 @@ function FabricOfLifeVideo({ onEnded }) {
 
   return (
     <span style={{ display: "inline-block", verticalAlign: "bottom", height: "1.65em", border: "none", outline: "none" }}>
-      <video ref={videoRef} src="/images/research/fabric-of-life.mov" muted playsInline style={{ display: "none" }} />
+      <video ref={videoRef} src="/videos/research/fabric-of-life.mov" muted playsInline style={{ display: "none" }} />
       <canvas ref={canvasRef} aria-label="fabric of life" style={{ display: "block", height: "100%", width: "auto", border: "none", outline: "none" }} />
     </span>
   );
@@ -608,7 +608,7 @@ export default function Research() {
   const onInkDone = useCallback(() => setInkDone(true), []);
 
   useEffect(() => {
-    fetchJSONC("/research.jsonc")
+    fetchJSONC("/data/research.jsonc")
       .then(setItems)
       .catch((e) => setError(e?.message ?? "Failed to load research topics"));
   }, []);

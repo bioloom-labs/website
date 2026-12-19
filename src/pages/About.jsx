@@ -528,7 +528,7 @@ export default function About() {
     let mounted = true;
     async function load() {
       try {
-        const payload = await fetchJSONC("/about.jsonc");
+        const payload = await fetchJSONC("/data/about.jsonc");
         if (mounted) {
           setData(payload);
           setError(null);
@@ -595,7 +595,7 @@ export default function About() {
       videos.sections ||
       videos.intro ||
       narrativeVideos[0] ||
-      "/images/videos/about/handseeds.mov";
+      "/videos/about/handseeds.mov";
     const collaboratorsPoster =
       (posters.collaborators || posters.sections || posters.intro || null);
     const collaboratorsCredit =
@@ -611,7 +611,7 @@ export default function About() {
           index: idx,
           video: isWhyBioloom
             ? (videos.intro || narrativeVideos[idx])
-            : (narrativeVideos[idx] || "/images/videos/about/handseeds.mov"),
+            : (narrativeVideos[idx] || "/videos/about/handseeds.mov"),
           poster: isWhyBioloom ? (posters.intro || narrativePosters[idx]) : narrativePosters[idx],
           credit: isWhyBioloom
             ? (attributions.intro || narrativeAttributions[idx] || null)
@@ -626,7 +626,7 @@ export default function About() {
         id: "about-sections",
         type: "sections",
         sections,
-        video: videos.sections || "/images/videos/about/beereddahlia.mp4",
+        video: videos.sections || "/videos/about/beereddahlia.mp4",
         poster: posters.sections,
         credit: attributions.sections || null,
         dim: SCENE_DIM,

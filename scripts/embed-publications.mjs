@@ -3,8 +3,8 @@
 //
 //   node scripts/embed-publications.mjs
 //
-// Reads  public/scholar-publications.json
-// Writes public/publications-embeddings.json   (commit this artifact)
+// Reads  public/data/scholar-publications.json
+// Writes public/data/publications-embeddings.json   (commit this artifact)
 //
 // Re-run whenever the publication list changes (e.g. after the weekly
 // fetch_scholar.py update). Publications without a matching embedding simply
@@ -16,9 +16,9 @@ import { fileURLToPath } from "node:url";
 import { pipeline } from "@huggingface/transformers";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PUBLIC = path.join(__dirname, "..", "public");
-const IN = path.join(PUBLIC, "scholar-publications.json");
-const OUT = path.join(PUBLIC, "publications-embeddings.json");
+const DATA = path.join(__dirname, "..", "public", "data");
+const IN = path.join(DATA, "scholar-publications.json");
+const OUT = path.join(DATA, "publications-embeddings.json");
 
 const MODEL = "Xenova/all-MiniLM-L6-v2";
 

@@ -61,7 +61,7 @@ export default function App() {
       // Warm the About page so its first videos are cached before the user
       // navigates. Shared clips are de-duplicated via the data-preload-video
       // attribute.
-      for (const path of ["/about.jsonc"]) {
+      for (const path of ["/data/about.jsonc"]) {
         try {
           const data = await fetchJSONC(path);
           if (cancelled) return;
