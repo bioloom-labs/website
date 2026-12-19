@@ -246,6 +246,10 @@ body {
    (added by React on mouseenter/focus, removed and re-armed via double
    rAF) replays the sequence every time. */
 
+/* The plant's grow overshoot and leftward sway reach a little past the
+   viewBox; without this the leaf tip is clipped for those frames. */
+.bioloom-logo { overflow: visible; }
+
 .bioloom-logo .g-fabric,
 .bioloom-logo .g-plant,
 .bioloom-logo .g-plant-wave,

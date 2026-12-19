@@ -96,6 +96,7 @@ function buildLinks(person) {
     if (low.includes("orcid.org")) result.push({ href: normalizeUrl(l), label: "ORCID", type: "orcid" });
     else if (low.includes("scholar.google")) result.push({ href: normalizeUrl(l), label: "Scholar", type: "scholar" });
     else if (low.includes("researchgate")) result.push({ href: normalizeUrl(l), label: "ResearchGate", type: "researchgate" });
+    else if (low.includes("bsky.app")) result.push({ href: normalizeUrl(l), label: "Bluesky", type: "bluesky" });
   });
   return result;
 }
@@ -108,6 +109,7 @@ function LinkIcon({ type, size = "3.5" }) {
   if (type === "orcid") return <img src="/images/socials/orcid.webp" className={cls} alt="ORCID" />;
   if (type === "scholar") return <img src="/images/socials/googlescholar.webp" className={cls} alt="Scholar" />;
   if (type === "researchgate") return <img src="/images/socials/researchgate.webp" className={cls} alt="ResearchGate" />;
+  if (type === "bluesky") return <img src="/images/socials/bluesky.svg" className={cls} alt="Bluesky" />;
   if (type === "kew") return <img src="/images/logos/kew.webp" className={`h-${size} w-5 object-contain`} style={{ filter: "brightness(0) invert(1)" }} alt="Kew" />;
   if (type === "unep") return <img src="/images/logos/unep-wcmc-emblem.svg" className={cls} alt="UNEP-WCMC" />;
   return <Globe className={`h-${size} w-${size}`} />;

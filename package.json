@@ -6,21 +6,16 @@
   "scripts": {
     "dev": "vite",
     "embed-pubs": "node scripts/embed-publications.mjs",
-    "update-thumbnails": "node scripts/update-thumbnails.mjs",
-    "build": "npm run update-thumbnails && vite build && node scripts/prerender.mjs",
+    "build": "vite build && node scripts/prerender.mjs",
     "prerender": "node scripts/prerender.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.2.0",
     "framer-motion": "^11.0.0",
-    "html-to-image": "^1.11.13",
-    "jspdf": "^4.2.1",
     "lucide-react": "^0.453.0",
-    "node-fetch": "^3.3.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-pageflip": "^2.0.3",
     "react-router-dom": "^6.28.0"
   },
   "devDependencies": {
