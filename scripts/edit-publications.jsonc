@@ -4,6 +4,13 @@
   // Papers to leave off the page
   "hide": [
     // "10.1234/abcd",
+    // MSc dissertations: assessed, not peer reviewed
+    "Patterns and drivers of crop diversity in the highlands of southwest Ethiopia",
+    "Prioritising the conservation and use of resilient crop wild relatives in sub-Saharan Africa under climate change",
+    "The determinants of geographic variation in within-population genetic diversity: a global meta-analysis",
+    // Second copies of a paper already listed
+    "Interactions between specific breeding system and ploidy play a critical role in increasing niche adaptability in a global food crop",
+    "The carob tree at the crossroad of domestication center and refugia hypotheses",
   ],
 
   // Corrections to individual fields: title, authors, year, date (YYYY-MM-DD), journal, abstract, url
