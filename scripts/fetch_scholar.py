@@ -7,7 +7,8 @@ public/data/scholar_authors.jsonc. The profile gives the title, year, venue and
 citation count. Scholar's per-paper pages now sit behind a JavaScript check
 that scripts can't pass, so for new papers the authors, link and abstract come
 from OpenAlex (matched by title), with the abstract taken from Crossref where
-the publisher deposited one. A paper OpenAlex doesn't have is still listed,
+the publisher deposited one. Journal names come from Crossref, and are checked
+again on every run. A paper OpenAlex doesn't have is still listed,
 crediting the lab member, and is looked up again on later runs.
 Hand edits (hide / fix / add) come from scripts/edit-publications.jsonc.
 
@@ -21,6 +22,7 @@ Google Scholar rate-limits aggressively and blocks most requests from GitHub's
 servers, so this normally runs from a laptop (see the launchd job).
 """
 
+import functools
 import html
 import json
 import re
@@ -98,18 +100,79 @@ def openalex_abstract(inverted_index):
     return re.sub(rf"(^|[.!?] )({SECTION_HEADINGS}) (?=[A-Z])", r"\1\2: ", text)
 
 
+@functools.lru_cache(maxsize=None)
+def crossref_record(doi):
+    """Crossref's record for a DOI: {} if it has none, None if it can't be reached."""
+    try:
+        return get_json("https://api.crossref.org/works/" + urllib.parse.quote(doi))["message"]
+    except urllib.error.HTTPError as e:
+        return {} if e.code == 404 else None
+    except Exception:
+        return None
+
+
+def crossref_journal(doi):
+    """The journal name the publisher registered, or "" (preprints have none)."""
+    names = (crossref_record(doi) or {}).get("container-title") or [""]
+    name = html.unescape(names[0]).strip()
+    return name.title() if name.isupper() and " " in name else name  # "PLANTS, PEOPLE, PLANET"
+
+
 def crossref_abstract(doi):
     """The publisher's abstract (JATS XML) as plain text, keeping section
     headings as "Heading: text". Empty if Crossref has none."""
-    try:
-        raw = get_json("https://api.crossref.org/works/" + urllib.parse.quote(doi))["message"].get("abstract") or ""
-    except Exception:
-        return ""
+    raw = (crossref_record(doi) or {}).get("abstract") or ""
     raw = re.sub(r"<jats:title>\s*(abstract|summary)\s*</jats:title>", " ", raw, flags=re.I)
     raw = re.sub(r"<jats:title>(.*?)</jats:title>", lambda m: f" {m.group(1).strip().rstrip(':')}: ", raw, flags=re.S)
     raw = re.sub(r"</?jats:(p|sec)\b[^>]*>", " ", raw)  # block tags separate words
     raw = re.sub(r"<[^>]+>", "", raw)                    # inline tags (italic etc.) don't
     return tidy(html.unescape(raw))
+
+
+def doi_of(pub):
+    """A saved paper's DOI: its "doi" field, or the one its link contains, or ""."""
+    if pub.get("doi"):
+        return bare_doi(pub["doi"])
+    url = pub.get("url")
+    nature = re.search(r"nature\.com/articles/([\w-]+)", url or "")
+    if nature:
+        return "10.1038/" + nature.group(1)
+    doi = re.search(r"10\.\d{4,9}/[^\s?#]+", url or "")
+    return re.sub(r"(/(meta|full|abstract|pdf)|\.abstract)$", "", doi.group(0)) if doi else ""
+
+
+def crossref_date(doi):
+    """The day a paper went online (or a preprint was posted) as YYYY-MM-DD.
+    Empty if Crossref has only a month or year."""
+    message = crossref_record(doi) or {}
+    for field in ("published-online", "posted", "published"):
+        parts = message.get(field, {}).get("date-parts", [[]])[0]
+        if len(parts) == 3:
+            return "{:04d}-{:02d}-{:02d}".format(*parts)
+    return ""
+
+
+def date_for_saved(pub, lab_name):
+    """The date of a paper saved without one. Crossref comes first: OpenAlex can
+    give a preprint the date of its journal version, or the 1st when only the
+    month or year is known."""
+    doi = doi_of(pub)
+    date = crossref_date(doi) if doi else ""
+    if date:
+        return date
+    work = None
+    if doi:
+        try:
+            work = get_json("https://api.openalex.org/works/doi:" + urllib.parse.quote(doi)
+                            + "?select=doi,publication_date")
+        except Exception:
+            pass
+    work = work or find_in_openalex(pub["title"], pub.get("year"), lab_name)
+    time.sleep(0.2)
+    if not work:
+        return ""
+    found = bare_doi(work.get("doi"))
+    return (crossref_date(found) if found and found != doi else "") or work.get("publication_date") or ""
 
 
 def openalex_journal(work):
@@ -138,7 +201,7 @@ def find_in_openalex(title, year, lab_name):
     query = urllib.parse.urlencode({
         "search": title[:250],
         "per-page": 5,
-        "select": "doi,title,publication_year,type,authorships,primary_location,"
+        "select": "doi,title,publication_year,publication_date,type,authorships,primary_location,"
                   "locations,abstract_inverted_index",
     })
     try:
@@ -170,6 +233,7 @@ def details_for(pub, name, scholar_id):
         "title": title,
         "authors": [name],
         "year": year,
+        "date": "",
         "journal": scholar_venue(bib.get("citation")),
         "abstract": "",
         "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view="
@@ -188,7 +252,8 @@ def details_for(pub, name, scholar_id):
     authors = [a["author"].get("display_name") or a.get("raw_author_name") or "" for a in w["authorships"]]
     entry.update({
         "authors": [a for a in authors if a] or [name],
-        "journal": openalex_journal(w) or entry["journal"],
+        "date": (crossref_date(doi) if doi else "") or w.get("publication_date") or "",
+        "journal": (crossref_journal(doi) if doi else "") or openalex_journal(w) or entry["journal"],
         "abstract": (crossref_abstract(doi) if doi else "") or openalex_abstract(w.get("abstract_inverted_index")),
         "url": w.get("doi") or (w.get("primary_location") or {}).get("landing_page_url") or entry["url"],
         "_details": "openalex",
@@ -198,8 +263,9 @@ def details_for(pub, name, scholar_id):
 
 
 def fetch_pubs_for_author(scholar_id, name, previous, max_pubs=None):
-    """Saved papers keep their details (with the profile's citation count); new
-    ones, and ones OpenAlex didn't have last time, are looked up."""
+    """Saved papers keep their details, with the profile's citation count and
+    Crossref's journal name; new ones, and ones OpenAlex didn't have last time,
+    are looked up."""
     print(f"\nFetching: {name} ({scholar_id})")
 
     author = scholarly.search_author_id(scholar_id)
@@ -213,11 +279,18 @@ def fetch_pubs_for_author(scholar_id, name, previous, max_pubs=None):
     print(f"  {len(publications)} papers on profile")
 
     pubs = []
+    crossref_up = True  # after one failure, leave the other journal names for next time
     for pub in publications:
         title = pub.get("bib", {}).get("title", "Untitled")
         old = previous.get(key(title))
         if old and old.get("authors") and old.get("_details") != PROFILE_ONLY:
-            pubs.append({**old, "citations": pub.get("num_citations", old.get("citations", 0))})
+            journal, doi = old.get("journal", ""), doi_of(old)
+            if doi and crossref_up:
+                crossref_up = crossref_record(doi) is not None
+                journal = crossref_journal(doi) or journal
+            pubs.append({**old, "date": old.get("date") or date_for_saved(old, name),
+                         "journal": journal,
+                         "citations": pub.get("num_citations", old.get("citations", 0))})
             continue
         print(f"  Looking up: {title[:70]}")
         pubs.append(details_for(pub, name, scholar_id))
@@ -236,6 +309,8 @@ def apply_edits(pubs, edits):
     for ref, fields in edits.get("fix", {}).items():
         for p in pubs:
             if matches(p, ref):
+                if "title" in fields:  # the next fetch looks it up by Scholar's title
+                    p.setdefault("_scholar_title", p["title"])
                 p.update(fields)
     for p in edits.get("add", []):
         pubs.append({"authors": [], "journal": "", "abstract": "", "url": "", "citations": 0, **p})
@@ -253,7 +328,7 @@ def main():
     previous = {}
     if OUTPUT_FILE.exists():
         for p in json.loads(OUTPUT_FILE.read_text(encoding="utf-8")):
-            previous[key(p["title"])] = p
+            previous[key(p.get("_scholar_title") or p["title"])] = p
 
     all_pubs = []
     seen_titles = set()  # deduplicate by title
@@ -292,9 +367,11 @@ def main():
 
     all_pubs = apply_edits(all_pubs, edits)
 
-    # Sort newest first, then by citation count
+    # Newest first. The year leads because the page groups by it, and it can be
+    # the issue's year, one later than the date the paper went online. Papers
+    # with no date go last in their year.
     all_pubs.sort(
-        key=lambda p: (p.get("year") or 0, p.get("citations") or 0),
+        key=lambda p: (p.get("year") or 0, p.get("date") or "", p.get("citations") or 0),
         reverse=True,
     )
 

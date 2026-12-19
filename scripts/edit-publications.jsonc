@@ -6,9 +6,26 @@
     // "10.1234/abcd",
   ],
 
-  // Corrections to individual fields: title, authors, year, journal, abstract, url
+  // Corrections to individual fields: title, authors, year, date (YYYY-MM-DD), journal, abstract, url
   "fix": {
     // "10.1234/abcd": { "journal": "Correct Journal Name" },
+    "Distribution of the Tumbes Tyrant Tumbezia salvini with comments on marginal records": {
+      "authors": ["Oscar Gonzalez", "Samuel Pironon", "Carolina Tovar"]
+    },
+    "Anopheles stephensi occurrence data 1985-2019": {
+      "authors": ["Marianne Sinka", "Samuel Pironon", "Nicola Massey", "Joshua Longbottom", "Janet Hemingway", "Catherine Moyes", "Katherine Willis"],
+      "date": "2020-08-14",
+      "url": "https://doi.org/10.5061/dryad.3xsj3txcx"
+    },
+    "A strong east–west Mediterranean divergence supports a new phylogeographic history of the carob tree (Ceratonia siliqua, Leguminosae) and multiple …": {
+      "title": "A strong east–west Mediterranean divergence supports a new phylogeographic history of the carob tree (Ceratonia siliqua, Leguminosae) and multiple domestications from native populations"
+    },
+    "Data from: A strong east–west Mediterranean divergence supports a new phylogeographic history of the carob tree (Ceratonia siliqua, Leguminosae) and multiple domestications …": {
+      "title": "Data from: A strong east–west Mediterranean divergence supports a new phylogeographic history of the carob tree (Ceratonia siliqua, Leguminosae) and multiple domestications from native populations"
+    },
+    "The ‘Hutchinsonian niche’as an assemblage of demographic niches: implications for species geographic ranges": {
+      "title": "The ‘Hutchinsonian niche’ as an assemblage of demographic niches: implications for species geographic ranges"
+    },
   },
 
   // Papers not on anyone's Scholar profile
